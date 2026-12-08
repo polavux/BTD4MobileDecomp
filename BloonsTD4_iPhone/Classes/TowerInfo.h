@@ -7,7 +7,7 @@ enum TOWER_TYPE {
   TOWER_TYPE_BOOMERANG,
   TOWER_TYPE_BOMB_TOWER,
   TOWER_TYPE_ICE_TOWER,
-  TOWER_TYPE_GLUE_TOWER,
+  TOWER_TYPE_GLUE_GUNNER,
   TOWER_TYPE_MONKEY_BEACON,
   TOWER_TYPE_SUPER_MONKEY,
   TOWER_TYPE_MORTAR_TOWER,
@@ -68,7 +68,7 @@ private:
   TowerInfo_Struct mBoomerang;
   TowerInfo_Struct mBombTower;
   TowerInfo_Struct mIceTower;
-  TowerInfo_Struct mGlueTower;
+  TowerInfo_Struct mGlueGunner;
   TowerInfo_Struct mMonkeyBeacon;
   TowerInfo_Struct mSuperMonkey;
   TowerInfo_Struct mMortarTower;
